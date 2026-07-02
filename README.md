@@ -50,7 +50,7 @@ const drhoobs = {
   skills: ["Back-end development", "Adaptable"],
   contactable: true,
   preferredContactMethod: "Discord",
-  email: "b.harry404@icloud.com",
+  email: "me@harrybirds.dev",
   discord: "DrHooBs",
   lookingToCollab: true,
 };

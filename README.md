@@ -2,7 +2,13 @@ Hello, I'm Harry aka DrHooBs. I'm a student passionate about backend development
 
 Heres a summary of what languages I've used across my public repos:
 
-![Languages](https://github-readme-stats-amber-five-62.vercel.app/api/top-langs/?username=drhoobs&layout=compact)
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=drhoobs&langs_count=4&theme=dark_github"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=drhoobs&langs_count=4&theme=light_github" alt="Top Langs" />
+  </picture>
 
 Over time, I've gained experience with lots of tools, languages, libraries and operating systems
 
